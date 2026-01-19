@@ -1,0 +1,14 @@
+# Pythonの一時ファイル
+__pycache__/
+*.pyc
+
+# 実験結果・出力フォルダ
+result/
+result_csv/
+
+# 可視化の際に生成される一時フォルダ
+*_frames/
+
+# MacやWindowsのシステムファイル
+.DS_Store
+Thumbs.db

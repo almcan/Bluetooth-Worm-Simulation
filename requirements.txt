@@ -1,0 +1,6 @@
+mesa == 2.1.4
+pandas
+numpy
+matplotlib
+tqdm
+imageio
